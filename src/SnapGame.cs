@@ -10,9 +10,15 @@ namespace CardGames
         {
             Bitmap cards;
             cards = SwinGame.LoadBitmapNamed ("Cards", "Cards.png");
+<<<<<<< HEAD
             SwinGame.BitmapSetCellDetails (cards, 82, 110, 13, 5, 53);      // set the cells in the bitmap to match the cards
 
 			SwinGame.LoadFontNamed ("GameFont", " ChunkFive-Regular.otf", 12);
+=======
+            SwinGame.BitmapSetCellDetails (cards, 82, 110, 13, 5, 53); 
+			
+			SwinGame.LoadFontNamed ("GameFont", " ChunkFive-Regular.otf", 12);     // set the cells in the bitmap to match the cards
+>>>>>>> 30ea8f25bca90ae8a7f815e4f507ea3d4de54dae
         }
 
 		/// <summary>
@@ -51,7 +57,10 @@ myGame.Score(0), Color.RoyalBlue, "GameFont", 0, 30);
 SwinGame.DrawText ("Player 2 score: " +
 
 myGame.Score(1), Color.RoyalBlue, "GameFont", 0, 40);
+<<<<<<< HEAD
 				SwinGame.DrawCell (SwinGame.BitmapNamed ("Cards"), top.CardIndex, 350, 50);
+=======
+>>>>>>> 30ea8f25bca90ae8a7f815e4f507ea3d4de54dae
 			}
 			else
 			{
